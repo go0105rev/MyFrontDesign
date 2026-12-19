@@ -1,0 +1,15 @@
+# Agent
+AGENTS.md
+./agent/*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
